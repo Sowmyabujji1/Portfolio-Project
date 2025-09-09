@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2ecc71;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-top: 10px;
+      border: 3px solid white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #333;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #2ecc71;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #2ecc71;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .skills span {
+      background: #2ecc71;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #2ecc71;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #27ae60;
+    }
+
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #2ecc71;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <p>Welcome to my portfolio website</p>
+    <img src="passport size .jpg" alt="My Photo">
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a web developer with a passion for creating professional and user-friendly websites. 
+      With a strong foundation in HTML, CSS, and JavaScript, I focus on delivering clean, 
+      efficient, and visually appealing web solutions.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>SQL</span>
+      <span>Java</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="hero_image.jpg.jpg" alt="Project 1">
+        <h3>Amazon Clone</h3>
+        <p>A simple e-commerce clone website built with HTML & CSS.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <img src="passport size .jpg" alt="Project 2">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio website with modern UI.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <img src="images (2).webp" alt="Project 3">
+        <h3>Shinchan Fun World Website</h3>
+        <p>A cartoon-themed website built with HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <img src="online food delivery.png" alt="Project 4">
+        <h3>Online Food Delivery Website</h3>
+        <p>Designed Online Food Delivery website using HTML, CSS, and JavaScript.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <img src="Simple Calculator.jpg" alt="Project 5">
+        <h3>Simple Calculator Project</h3>
+        <p>A simple calculator using HTML,CSS and JavaScript to perform basic arithmetic operations.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project">
+        <img src="Digital Clock.jpg" alt="Project 6">
+        <h3>Digital Clock Project</h3>
+        <p>A digital clock using HTML,CSS and JavaScript that displays real-time hours,minutes and seconds with a responsive design.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>My Resume</h2>
+    <p>You can download my resume or view it directly below:</p>
+    
+    <!-- Download Resume Button -->
+    <a href="resume.pdf" download>
+      <button>📄 Download Resume</button>
+    </a>
+
+    <!-- Embedded Resume Viewer -->
+    <iframe src="resume.pdf" width="100%" height="600px" style="border:1px solid #ccc; border-radius:10px; margin-top:20px;"></iframe>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:youremail@example.com">chandragirisowmya15@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/yourusername" target="_blank">https://www.linkedin.com/in/chandragiri-sowmya-445b48266</a></p>
+  </section>
+  <footer>
+    <p>© 2025 My Portfolio | Designed by Me</p>
+  </footer>
+</body>
+</html>
